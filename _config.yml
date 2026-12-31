@@ -1,0 +1,12 @@
+title: Keep On Living
+description: Notes on finding meaning, noticing the small things, and carrying on.
+url: "https://mallikabubb.github.io"
+baseurl: "/keeponliving"
+
+markdown: kramdown
+permalink: /:year/:month/:day/:title/
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md

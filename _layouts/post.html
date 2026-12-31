@@ -1,0 +1,15 @@
+---
+layout: default
+---
+
+<article class="prose post">
+  <a class="back-link" href="{{ '/' | relative_url }}">← Back to the journal</a>
+  <header class="post-header">
+    <p class="eyebrow">{{ page.date | date: "%B %-d, %Y" }}</p>
+    <h1>{{ page.title | escape }}</h1>
+    {% if page.subtitle %}<p class="post-subtitle">{{ page.subtitle | escape }}</p>{% endif %}
+  </header>
+  <div class="post-body">
+    {{ content }}
+  </div>
+</article>
